@@ -1,4 +1,5 @@
-* General page style */ body {
+/* General page style */
+body {
   margin: 0;
   font-family: Arial, sans-serif;
   background-color: #ef7fa6; /* Light pink */
@@ -39,6 +40,30 @@
   border: none;
   padding: 8px 12px;
   cursor: pointer;
+}
+
+/* Responsive Navigation for Mobile */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* hidden by default on mobile */
+    flex-direction: column;
+    background-color: white;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    width: 200px;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  .menu-toggle {
+    display: block; /* show the hamburger menu */
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
 }
 
 /* Hero Section */
