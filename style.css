@@ -1,0 +1,143 @@
+* General page style */ body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ef7fa6; /* Light pink */
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 15px 40px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  color: #d63384; /* Dark pink */
+  font-size: 24px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.menu-toggle {
+  display: none;
+  background-color: #d63384;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero span {
+  color: #d63384;
+  font-weight: bold;
+}
+
+.btn {
+  background-color: #d63384;
+  color: white;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* About Section */
+.about {
+  background-color: white;
+  margin: 20px auto;
+  padding: 30px;
+  max-width: 900px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Projects Section */
+.projects {
+  background-color: white;
+  margin: 20px auto;
+  padding: 30px;
+  max-width: 1000px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.project-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background-color: #ffe5f1;
+  border: 1px solid #f5a6c6;
+  border-radius: 8px;
+  width: 260px;
+  padding: 10px;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.project-card a {
+  color: #d63384;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Contact Section */
+.contact {
+  background-color: white;
+  margin: 20px auto;
+  padding: 30px;
+  max-width: 900px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.contact form input,
+.contact form textarea {
+  width: 100%;
+  max-width: 400px;
+  padding: 8px;
+  margin: 8px auto;
+  display: block;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact button {
+  border: none;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: white;
+  padding: 15px;
+  margin-top: 20px;
+}
